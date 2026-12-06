@@ -1,9 +1,38 @@
-import { Database, Network, Webhook, type LucideIcon } from "lucide-react";
+import {
+  Boxes,
+  Braces,
+  Database,
+  FlaskConical,
+  GitCompareArrows,
+  Globe,
+  Network,
+  Repeat,
+  ShieldAlert,
+  ShieldCheck,
+  Terminal,
+  Webhook,
+  Workflow,
+  type LucideIcon,
+} from "lucide-react";
 import { techStack } from "../../data/portfolio";
 import type { SemanticIcon } from "../../types/portfolio";
 import "./TechStackSection.style.css";
 
-const semanticIcons: Record<SemanticIcon, LucideIcon> = { api: Webhook, database: Database, "data-model": Network };
+const semanticIcons: Record<SemanticIcon, LucideIcon> = {
+  api: Globe,
+  webhook: Webhook,
+  auth: ShieldCheck,
+  integration: Workflow,
+  database: Database,
+  "data-model": Network,
+  migrations: GitCompareArrows,
+  automation: Terminal,
+  "data-processing": Braces,
+  testing: FlaskConical,
+  "error-handling": ShieldAlert,
+  idempotency: Repeat,
+  containers: Boxes,
+};
 
 function TechStackSection() {
   return (
@@ -22,13 +51,20 @@ function TechStackSection() {
                 {tools.map(({ name, icon, semanticIcon, invertInDark }) => {
                   const Semantic = semanticIcon ? semanticIcons[semanticIcon] : undefined;
                   return (
-                  <li key={name}>
-                    {icon ? (
-                      <img src={icon} className={invertInDark ? "tech-icon-invert" : undefined}
-                        width={18} height={18} alt="" />
-                    ) : Semantic ? <Semantic className="tech-semantic-icon" size={18} aria-hidden="true" /> : null}
-                    {name}
-                  </li>
+                    <li key={name}>
+                      {icon ? (
+                        <img
+                          src={icon}
+                          className={invertInDark ? "tech-icon-invert" : undefined}
+                          width={18}
+                          height={18}
+                          alt=""
+                        />
+                      ) : Semantic ? (
+                        <Semantic className="tech-semantic-icon" size={18} aria-hidden="true" />
+                      ) : null}
+                      {name}
+                    </li>
                   );
                 })}
               </ul>

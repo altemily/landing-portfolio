@@ -15,7 +15,20 @@ export type SkillGroup = {
   skills: string[];
 };
 
-export type SemanticIcon = "api" | "database" | "data-model";
+export type SemanticIcon =
+  | "api"
+  | "webhook"
+  | "auth"
+  | "integration"
+  | "database"
+  | "data-model"
+  | "migrations"
+  | "automation"
+  | "data-processing"
+  | "testing"
+  | "error-handling"
+  | "idempotency"
+  | "containers";
 
 export type TechStackGroup = {
   title: string;

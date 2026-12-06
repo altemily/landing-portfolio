@@ -6,16 +6,21 @@ import rodsHome from "../assets/rods-home.png";
 import androidStudioIcon from "../assets/tech-icons/androidstudio.svg";
 import css3Icon from "../assets/tech-icons/css3.svg";
 import dartIcon from "../assets/tech-icons/dart.svg";
+import dockerIcon from "../assets/tech-icons/docker.svg";
 import expoIcon from "../assets/tech-icons/expo.svg";
+import expressIcon from "../assets/tech-icons/express.svg";
 import figmaIcon from "../assets/tech-icons/figma.svg";
+import firebaseIcon from "../assets/tech-icons/firebase.svg";
 import flutterIcon from "../assets/tech-icons/flutter.svg";
 import gitIcon from "../assets/tech-icons/git.svg";
 import githubIcon from "../assets/tech-icons/github.svg";
 import html5Icon from "../assets/tech-icons/html5.svg";
 import javascriptIcon from "../assets/tech-icons/javascript.svg";
 import kotlinIcon from "../assets/tech-icons/kotlin.svg";
+import nestjsIcon from "../assets/tech-icons/nestjs.svg";
 import nodejsIcon from "../assets/tech-icons/nodejs.svg";
 import postgresqlIcon from "../assets/tech-icons/postgresql.svg";
+import prismaIcon from "../assets/tech-icons/prisma.svg";
 import pythonIcon from "../assets/tech-icons/python.svg";
 import reactIcon from "../assets/tech-icons/react.svg";
 import tailwindIcon from "../assets/tech-icons/tailwindcss.svg";
@@ -90,15 +95,30 @@ export const techStack: TechStackGroup[] = [
     { name: "CSS3", icon: css3Icon },
     { name: "Tailwind CSS", icon: tailwindIcon },
   ] },
-  { title: "Backend & Automation", tools: [
+  { title: "Backend Development", tools: [
     { name: "Node.js", icon: nodejsIcon },
+    { name: "Express", icon: expressIcon, invertInDark: true },
+    { name: "NestJS", icon: nestjsIcon },
     { name: "Python", icon: pythonIcon },
     { name: "APIs REST", semanticIcon: "api" },
+    { name: "Webhooks", semanticIcon: "webhook" },
+    { name: "Autenticação e autorização", semanticIcon: "auth" },
+    { name: "Integração de sistemas", semanticIcon: "integration" },
   ] },
   { title: "Database & Data", tools: [
     { name: "PostgreSQL", icon: postgresqlIcon },
     { name: "SQL", semanticIcon: "database" },
+    { name: "Prisma", icon: prismaIcon, invertInDark: true },
+    { name: "Firestore", icon: firebaseIcon },
     { name: "Modelagem de dados", semanticIcon: "data-model" },
+    { name: "Migrations", semanticIcon: "migrations" },
+  ] },
+  { title: "Automation & Quality", tools: [
+    { name: "Automação com Python", semanticIcon: "automation" },
+    { name: "Processamento de dados", semanticIcon: "data-processing" },
+    { name: "Testes automatizados", semanticIcon: "testing" },
+    { name: "Tratamento de erros", semanticIcon: "error-handling" },
+    { name: "Idempotência", semanticIcon: "idempotency" },
   ] },
   { title: "Developer Tools", tools: [
     { name: "Git", icon: gitIcon },
@@ -106,6 +126,8 @@ export const techStack: TechStackGroup[] = [
     { name: "VS Code", icon: vscodeIcon },
     { name: "Android Studio", icon: androidStudioIcon },
     { name: "Figma", icon: figmaIcon },
+    { name: "Docker", icon: dockerIcon },
+    { name: "Docker Compose", semanticIcon: "containers" },
   ] },
 ];
 
