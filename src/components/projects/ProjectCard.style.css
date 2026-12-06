@@ -66,7 +66,7 @@
   border: 1px solid color-mix(in srgb, var(--preview-accent) 24%, #484951);
   border-radius: clamp(.9rem, 2vw, 1.35rem);
   background: #15161a;
-  box-shadow: .45rem .55rem 1.15rem #0006;
+  box-shadow: .45rem .55rem 1.15rem var(--shadow-phone);
   transform: rotate(var(--phone-angle));
   transform-origin: top center;
 }
