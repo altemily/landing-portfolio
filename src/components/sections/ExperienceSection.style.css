@@ -4,3 +4,14 @@
 
 .experience-title-row { display: block; }
 .experience-title-row p { margin-top: .15rem; text-align: left; font-size: .88rem; font-weight: 600; }
+
+.experience-title-row .experience-role { margin-top: .4rem; color: var(--color-text); font: 600 1.05rem/1.3 var(--font-display); letter-spacing: -.01em; }
+.experience-title-row .experience-meta { margin-top: .35rem; color: var(--color-muted); font: 400 .65rem/1.5 var(--font-mono); letter-spacing: .02em; }
+.experience-projects { display: grid; gap: .4rem; max-width: 36rem; margin-top: 1.1rem; }
+.experience-projects > div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1rem; font-size: .8rem; }
+.experience-projects dt { color: var(--color-text-soft); font-weight: 600; }
+.experience-projects dd { color: var(--color-muted); }
+.experience-link { display: inline-flex; align-items: center; gap: .3rem; margin-top: .9rem; color: var(--color-text-soft); font-size: .78rem; text-underline-offset: .25em; }
+.experience-link svg { width: .8rem; color: var(--color-accent-text); transition: transform 160ms ease; }
+.experience-link:hover svg { transform: translate(2px, -2px); }
+@media (max-width: 34rem) { .experience-projects > div { grid-template-columns: 1fr; gap: 0; } }
