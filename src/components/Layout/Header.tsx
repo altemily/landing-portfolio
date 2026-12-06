@@ -2,6 +2,7 @@ import { Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import avatar from "../../assets/avatar.png";
 import { navigation } from "../../data/portfolio";
+import ThemeToggle from "./ThemeToggle";
 import "./Header.style.css";
 
 function Header() {
@@ -41,12 +42,6 @@ function Header() {
           <img className="nav-mark nav-avatar" src={avatar} alt="" />
           <span>Ariane Carvalho</span>
         </a>
-        <button ref={toggle} type="button" className="menu-toggle"
-          aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}
-          aria-expanded={isMenuOpen} aria-controls="main-menu"
-          onClick={() => setIsMenuOpen(!isMenuOpen)}>
-          {isMenuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
-        </button>
         <div className={isMenuOpen ? "nav-panel is-open" : "nav-panel"} id="main-menu">
           <ul className="nav-links">
             {navigation.map(({ id, label }) => (
@@ -61,6 +56,15 @@ function Header() {
               </li>
             ))}
           </ul>
+        </div>
+        <div className="nav-actions">
+          <ThemeToggle />
+          <button ref={toggle} type="button" className="menu-toggle"
+            aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}
+            aria-expanded={isMenuOpen} aria-controls="main-menu"
+            onClick={() => setIsMenuOpen(!isMenuOpen)}>
+            {isMenuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+          </button>
         </div>
       </nav>
     </header>
