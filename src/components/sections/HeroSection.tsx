@@ -32,7 +32,7 @@ function HeroSection() {
 
           <h1 id="hero-title">
             Ariane
-            <br />
+            <br />{" "}
             <span className="hero-surname">Carvalho</span>
             <span className="hero-dot">.</span>
           </h1>
