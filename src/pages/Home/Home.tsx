@@ -1,6 +1,7 @@
 import Footer from "../../components/Layout/Footer";
 import Header from "../../components/Layout/Header";
 import AboutSection from "../../components/sections/AboutSection";
+import ExperienceSection from "../../components/sections/ExperienceSection";
 import HeroSection from "../../components/sections/HeroSection";
 import ProjectsSection from "../../components/sections/ProjectsSection";
 import "./Home.style.css";
@@ -12,6 +13,7 @@ function Home() {
       <main className="home-page">
         <HeroSection />
         <ProjectsSection />
+        <ExperienceSection />
         <AboutSection />
       </main>
       <Footer />
