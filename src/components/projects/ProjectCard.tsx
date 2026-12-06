@@ -1,9 +1,10 @@
 import { ArrowUpRight } from "lucide-react";
 import type { Project } from "../../types/portfolio";
+import SmartphoneMockup from "./SmartphoneMockup";
 import "./ProjectCard.style.css";
 
 function ProjectCard({ project }: { project: Project }) {
-  const { name, description, stack, icon, accent, featured, caseUrl, storeUrl } = project;
+  const { name, description, stack, icon, accent, featured, screenshot, caseUrl, storeUrl } = project;
 
   return (
     <article className={`project-card project-${accent}${featured ? " project-featured" : ""}`}>
@@ -24,6 +25,9 @@ function ProjectCard({ project }: { project: Project }) {
         ) : caseUrl && (
           <a href={caseUrl}>Conhecer projeto <ArrowUpRight aria-hidden="true" /></a>
         )}
+      </div>
+      <div className="project-preview">
+        <SmartphoneMockup icon={icon} screenshot={screenshot} />
       </div>
     </article>
   );

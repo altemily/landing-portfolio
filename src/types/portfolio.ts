@@ -4,6 +4,7 @@ export type Project = {
   featured?: boolean;
   caseUrl?: string;
   storeUrl?: string;
+  screenshot?: { src: string; alt: string };
   description: string;
   accent: "violet" | "green" | "white";
   stack: string[];
