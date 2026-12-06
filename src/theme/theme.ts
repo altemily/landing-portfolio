@@ -1,7 +1,11 @@
-﻿export type Theme = "dark" | "light";
+export type Theme = "dark" | "light";
 
 export const THEME_STORAGE_KEY = "theme";
 export const DEFAULT_THEME: Theme = "dark";
+export const THEME_COLORS: Record<Theme, string> = {
+  dark: "#16171a",
+  light: "#f4f5f7",
+};
 
 export function isTheme(value: unknown): value is Theme {
   return value === "dark" || value === "light";
@@ -27,4 +31,8 @@ export function storeTheme(theme: Theme): void {
 
 export function applyTheme(theme: Theme): void {
   document.documentElement.dataset.theme = theme;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) {
+    meta.setAttribute("content", THEME_COLORS[theme]);
+  }
 }

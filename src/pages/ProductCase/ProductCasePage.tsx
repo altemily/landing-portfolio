@@ -2,7 +2,7 @@ import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import Footer from "../../components/Layout/Footer";
 import Header from "../../components/Layout/Header";
 import SmartphoneMockup from "../../components/projects/SmartphoneMockup";
-import { useDocumentMeta } from "../../hooks/useDocumentMeta";
+import { SITE_URL, useDocumentMeta } from "../../hooks/useDocumentMeta";
 import { Link } from "../../router/RouterProvider";
 import type { ProductCase } from "../../types/caseStudy";
 import "./ProductCasePage.style.css";
@@ -12,7 +12,10 @@ type ProductCasePageProps = {
 };
 
 function ProductCasePage({ productCase }: ProductCasePageProps) {
-  useDocumentMeta(productCase.meta.title, productCase.meta.description);
+  useDocumentMeta(productCase.meta.title, productCase.meta.description, {
+    canonicalUrl: `${SITE_URL}${productCase.route}/`,
+    ogType: "article",
+  });
 
   const {
     accent,
