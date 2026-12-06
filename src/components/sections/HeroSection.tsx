@@ -1,7 +1,64 @@
-import avatar from "../../assets/avatar.png";
-import {ArrowDownRight,Code2, Github, Linkedin, Smartphone} from "lucide-react";
+import { ArrowDownRight, Github } from "lucide-react";
+import heroDark from "../../assets/hero/hero-dark.webp";
+import heroLight from "../../assets/hero/hero-light.webp";
 import { socialLinks } from "../../data/portfolio";
+import { useTheme } from "../../theme/ThemeProvider";
 import "./HeroSection.style.css";
-const technologies=["React Native","Expo","TypeScript","Kotlin","Flutter","PostgreSQL"];
-function HeroSection(){return <section className="hero" aria-labelledby="hero-title"><div className="wrap hero-grid"><div className="hero-content"><p className="hero-role"><span aria-hidden="true"/>Mobile Software Developer</p><h1 id="hero-title">Building real<br/><span>mobile products.</span></h1><p className="hero-kicker">From idea to everyday use.</p><p className="hero-description">Desenvolvo aplicativos móveis com foco em produto, experiência do usuário e soluções para problemas reais do dia a dia.</p><div className="hero-actions"><a className="button button-primary" href="#projetos">Ver projetos <ArrowDownRight aria-hidden="true"/></a><a className="button button-secondary" href="https://github.com/altemily" target="_blank" rel="noreferrer">GitHub <Github aria-hidden="true"/></a></div><ul className="hero-tech" aria-label="Tecnologias principais">{technologies.map(item=><li key={item}>{item}</li>)}</ul></div><div className="hero-profile"><div className="hero-visual"><div className="avatar-frame"><img className="hero-avatar" src={avatar} alt="Avatar de Ariane Carvalho" /></div><Code2 className="visual-icon visual-icon-code" aria-hidden="true"/><Smartphone className="visual-icon visual-icon-phone" aria-hidden="true"/></div><nav className="hero-socials" aria-label="Perfis sociais"><a href={socialLinks.github} target="_blank" rel="noreferrer"><Github aria-hidden="true" /> GitHub</a><a href={socialLinks.linkedin} target="_blank" rel="noreferrer"><Linkedin aria-hidden="true" /> LinkedIn</a></nav></div></div></section>}
+
+function HeroSection() {
+  const { theme } = useTheme();
+  const illustration = theme === "dark" ? heroDark : heroLight;
+
+  return (
+    <section className="hero" aria-labelledby="hero-title">
+      <div className="hero-backdrop" aria-hidden="true">
+        <img
+          className="hero-illustration"
+          src={illustration}
+          alt=""
+          width={1536}
+          height={1024}
+          decoding="async"
+          fetchPriority="high"
+        />
+      </div>
+
+      <div className="wrap hero-foreground">
+        <div className="hero-content">
+          <p className="hero-role">
+            <span aria-hidden="true" />
+            Desenvolvedora de Software Mobile
+          </p>
+
+          <h1 id="hero-title">
+            Ariane
+            <br />
+            <span className="hero-surname">Carvalho</span>
+            <span className="hero-dot">.</span>
+          </h1>
+
+          <p className="hero-description">
+            Desenvolvo aplicativos móveis com foco em produto, experiência do
+            usuário e soluções para problemas reais.
+          </p>
+
+          <div className="hero-actions">
+            <a className="button button-primary" href="#projetos">
+              Ver projetos <ArrowDownRight aria-hidden="true" />
+            </a>
+            <a
+              className="button button-secondary"
+              href={socialLinks.github}
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub <Github aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default HeroSection;
