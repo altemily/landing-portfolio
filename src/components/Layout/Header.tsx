@@ -12,6 +12,13 @@ function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [active, setActive] = useState(isHome ? "inicio" : "projetos");
   const toggle = useRef<HTMLButtonElement>(null);
+  const menu = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (isMenuOpen && window.matchMedia("(max-width: 48rem)").matches) {
+      menu.current?.querySelector("a")?.focus();
+    }
+  }, [isMenuOpen]);
 
   useEffect(() => {
     if (!isHome) {
@@ -57,7 +64,7 @@ function Header() {
             <span>Ariane Carvalho</span>
           </Link>
         )}
-        <div className={isMenuOpen ? "nav-panel is-open" : "nav-panel"} id="main-menu">
+        <div ref={menu} className={isMenuOpen ? "nav-panel is-open" : "nav-panel"} id="main-menu">
           <ul className="nav-links">
             {navigation.map(({ id, label }) => (
               <li key={id}>
