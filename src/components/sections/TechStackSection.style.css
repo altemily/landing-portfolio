@@ -36,6 +36,5 @@
 
 .tech-stack-group li:hover { border-color: var(--color-primary-hover); }
 .tech-stack-group img { object-fit: contain; }
-.tech-stack-group img[src*="/github/"],
-.tech-stack-group img[src$="/expo.svg"] { filter: invert(var(--icon-invert)); }
+.tech-stack-group .tech-icon-invert { filter: invert(var(--icon-invert)); }
 .tech-semantic-icon { flex: none; color: var(--color-primary-hover); }

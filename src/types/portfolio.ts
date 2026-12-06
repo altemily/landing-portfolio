@@ -19,7 +19,7 @@ export type SemanticIcon = "api" | "database" | "data-model";
 
 export type TechStackGroup = {
   title: string;
-  tools: { name: string; icon?: string; semanticIcon?: SemanticIcon }[];
+  tools: { name: string; icon?: string; semanticIcon?: SemanticIcon; invertInDark?: boolean }[];
 };
 
 export type Experience = {

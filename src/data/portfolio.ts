@@ -3,6 +3,24 @@ import mercadoIcon from "../assets/mercado-icon.png";
 import rodsIcon from "../assets/appicon.png";
 import tenhoHome from "../assets/tenho-home.png";
 import rodsHome from "../assets/rods-home.png";
+import androidStudioIcon from "../assets/tech-icons/androidstudio.svg";
+import css3Icon from "../assets/tech-icons/css3.svg";
+import dartIcon from "../assets/tech-icons/dart.svg";
+import expoIcon from "../assets/tech-icons/expo.svg";
+import figmaIcon from "../assets/tech-icons/figma.svg";
+import flutterIcon from "../assets/tech-icons/flutter.svg";
+import gitIcon from "../assets/tech-icons/git.svg";
+import githubIcon from "../assets/tech-icons/github.svg";
+import html5Icon from "../assets/tech-icons/html5.svg";
+import javascriptIcon from "../assets/tech-icons/javascript.svg";
+import kotlinIcon from "../assets/tech-icons/kotlin.svg";
+import nodejsIcon from "../assets/tech-icons/nodejs.svg";
+import postgresqlIcon from "../assets/tech-icons/postgresql.svg";
+import pythonIcon from "../assets/tech-icons/python.svg";
+import reactIcon from "../assets/tech-icons/react.svg";
+import tailwindIcon from "../assets/tech-icons/tailwindcss.svg";
+import typescriptIcon from "../assets/tech-icons/typescript.svg";
+import vscodeIcon from "../assets/tech-icons/vscode.svg";
 import type { Experience, Project, SkillGroup, TechStackGroup } from "../types/portfolio";
 
 export const publicEmail = "altemilyc@gmail.com";
@@ -55,36 +73,36 @@ export const navigation = [
 
 export const techStack: TechStackGroup[] = [
   { title: "Mobile Development", tools: [
-    { name: "React Native", icon: "react/react-original" },
-    { name: "Expo", icon: "https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/expo.svg" },
-    { name: "Kotlin", icon: "kotlin/kotlin-original" },
-    { name: "Flutter", icon: "flutter/flutter-original" },
-    { name: "Dart", icon: "dart/dart-original" },
-    { name: "TypeScript", icon: "typescript/typescript-original" },
+    { name: "React Native", icon: reactIcon },
+    { name: "Expo", icon: expoIcon, invertInDark: true },
+    { name: "Kotlin", icon: kotlinIcon },
+    { name: "Flutter", icon: flutterIcon },
+    { name: "Dart", icon: dartIcon },
+    { name: "TypeScript", icon: typescriptIcon },
   ] },
   { title: "Frontend Development", tools: [
-    { name: "React", icon: "react/react-original" },
-    { name: "JavaScript", icon: "javascript/javascript-original" },
-    { name: "HTML5", icon: "html5/html5-original" },
-    { name: "CSS3", icon: "css3/css3-original" },
-    { name: "Tailwind CSS", icon: "tailwindcss/tailwindcss-original" },
+    { name: "React", icon: reactIcon },
+    { name: "JavaScript", icon: javascriptIcon },
+    { name: "HTML5", icon: html5Icon },
+    { name: "CSS3", icon: css3Icon },
+    { name: "Tailwind CSS", icon: tailwindIcon },
   ] },
   { title: "Backend & Automation", tools: [
-    { name: "Node.js", icon: "nodejs/nodejs-original" },
-    { name: "Python", icon: "python/python-original" },
+    { name: "Node.js", icon: nodejsIcon },
+    { name: "Python", icon: pythonIcon },
     { name: "APIs REST", semanticIcon: "api" },
   ] },
   { title: "Database & Data", tools: [
-    { name: "PostgreSQL", icon: "postgresql/postgresql-original" },
+    { name: "PostgreSQL", icon: postgresqlIcon },
     { name: "SQL", semanticIcon: "database" },
     { name: "Modelagem de dados", semanticIcon: "data-model" },
   ] },
   { title: "Developer Tools", tools: [
-    { name: "Git", icon: "git/git-original" },
-    { name: "GitHub", icon: "github/github-original" },
-    { name: "VS Code", icon: "vscode/vscode-original" },
-    { name: "Android Studio", icon: "androidstudio/androidstudio-original" },
-    { name: "Figma", icon: "figma/figma-original" },
+    { name: "Git", icon: gitIcon },
+    { name: "GitHub", icon: githubIcon, invertInDark: true },
+    { name: "VS Code", icon: vscodeIcon },
+    { name: "Android Studio", icon: androidStudioIcon },
+    { name: "Figma", icon: figmaIcon },
   ] },
 ];
 

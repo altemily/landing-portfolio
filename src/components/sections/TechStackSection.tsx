@@ -3,8 +3,6 @@ import { techStack } from "../../data/portfolio";
 import type { SemanticIcon } from "../../types/portfolio";
 import "./TechStackSection.style.css";
 
-const iconBase = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons";
-
 const semanticIcons: Record<SemanticIcon, LucideIcon> = { api: Webhook, database: Database, "data-model": Network };
 
 function TechStackSection() {
@@ -21,12 +19,12 @@ function TechStackSection() {
             <div className="tech-stack-group" key={title}>
               <h3>{title}</h3>
               <ul>
-                {tools.map(({ name, icon, semanticIcon }) => {
+                {tools.map(({ name, icon, semanticIcon, invertInDark }) => {
                   const Semantic = semanticIcon ? semanticIcons[semanticIcon] : undefined;
                   return (
                   <li key={name}>
                     {icon ? (
-                      <img src={icon.startsWith("https://") ? icon : `${iconBase}/${icon}.svg`}
+                      <img src={icon} className={invertInDark ? "tech-icon-invert" : undefined}
                         width={18} height={18} alt="" />
                     ) : Semantic ? <Semantic className="tech-semantic-icon" size={18} aria-hidden="true" /> : null}
                     {name}
