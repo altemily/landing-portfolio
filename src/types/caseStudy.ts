@@ -43,6 +43,7 @@ export type ProductCase = {
     href: string;
   };
   meta: {
+    imageAlt: string;
     title: string;
     description: string;
   };

@@ -25,6 +25,7 @@ export const productCases: Partial<Record<ProductCaseSlug, ProductCase>> = {
       href: "https://play.google.com/store/apps/details?id=com.altsoftwarelab.tenho",
     },
     meta: {
+      imageAlt: "Apresentação oficial das interfaces do aplicativo Tenho?",
       title: "Tenho? | Ariane Carvalho",
       description:
         "Conheça o Tenho?, aplicativo de inventário e organização pessoal desenvolvido por Ariane Carvalho.",

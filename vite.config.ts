@@ -42,7 +42,7 @@ function staticRouteMetaPlugin(): Plugin {
         let matchedImage: string | undefined;
         if (entry.imagePrefix) {
           for (const key of bundleKeys) {
-            if (key.indexOf(entry.imagePrefix) === 0) {
+            if (key.indexOf(entry.imagePrefix) === 0 && /\.webp$/.test(key)) {
               matchedImage = key;
               break;
             }
@@ -106,8 +106,8 @@ function staticRouteMetaPlugin(): Plugin {
 
         if (matchedImage) {
           html = html
-            .replace(/\s*<meta\s+property="og:image:width"\s+content="[^"]*"\s*\/>/, "")
-            .replace(/\s*<meta\s+property="og:image:height"\s+content="[^"]*"\s*\/>/, "");
+            .replace(/\s*<meta\s+property="og:image:width"\s+content="[^"]*"\s*\/>/, '\n    <meta property="og:image:width" content="1672" />')
+            .replace(/\s*<meta\s+property="og:image:height"\s+content="[^"]*"\s*\/>/, '\n    <meta property="og:image:height" content="941" />');
         }
 
         this.emitFile({

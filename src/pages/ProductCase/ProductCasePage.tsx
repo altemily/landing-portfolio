@@ -12,9 +12,15 @@ type ProductCasePageProps = {
 };
 
 function ProductCasePage({ productCase }: ProductCasePageProps) {
+  const showcase = productCase.heroScreenshot;
   useDocumentMeta(productCase.meta.title, productCase.meta.description, {
     canonicalUrl: `${SITE_URL}${productCase.route}/`,
     ogType: "article",
+    ogImage: showcase && new URL(showcase.src, new URL(SITE_URL).origin).href,
+    ogImageAlt: showcase && productCase.meta.imageAlt,
+    ogImageWidth: showcase?.width,
+    ogImageHeight: showcase?.height,
+    twitterCard: showcase ? "summary_large_image" : undefined,
   });
 
   const {

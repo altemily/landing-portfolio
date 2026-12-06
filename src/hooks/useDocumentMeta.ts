@@ -9,6 +9,9 @@ export const DEFAULT_META = {
   canonicalUrl: `${SITE_URL}/`,
   ogType: "website",
   ogImage: `${SITE_URL}/og-avatar.png`,
+  ogImageAlt: "Avatar de Ariane Carvalho",
+  ogImageWidth: 512,
+  ogImageHeight: 512,
   twitterCard: "summary",
 };
 
@@ -16,6 +19,9 @@ type DocumentMetaOptions = {
   canonicalUrl?: string;
   ogType?: string;
   ogImage?: string;
+  ogImageAlt?: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
   twitterCard?: string;
 };
 
@@ -32,6 +38,9 @@ export function useDocumentMeta(
   const canonicalUrl = options?.canonicalUrl ?? DEFAULT_META.canonicalUrl;
   const ogType = options?.ogType ?? DEFAULT_META.ogType;
   const ogImage = options?.ogImage ?? DEFAULT_META.ogImage;
+  const ogImageAlt = options?.ogImageAlt ?? DEFAULT_META.ogImageAlt;
+  const ogImageWidth = options?.ogImageWidth ?? DEFAULT_META.ogImageWidth;
+  const ogImageHeight = options?.ogImageHeight ?? DEFAULT_META.ogImageHeight;
   const twitterCard = options?.twitterCard ?? DEFAULT_META.twitterCard;
 
   useEffect(() => {
@@ -42,6 +51,9 @@ export function useDocumentMeta(
     setMeta('meta[property="og:url"]', canonicalUrl);
     setMeta('meta[property="og:type"]', ogType);
     setMeta('meta[property="og:image"]', ogImage);
+    setMeta('meta[property="og:image:alt"]', ogImageAlt);
+    setMeta('meta[property="og:image:width"]', String(ogImageWidth));
+    setMeta('meta[property="og:image:height"]', String(ogImageHeight));
     setMeta('meta[name="twitter:card"]', twitterCard);
     setMeta('meta[name="twitter:title"]', title);
     setMeta('meta[name="twitter:description"]', description);
@@ -49,5 +61,5 @@ export function useDocumentMeta(
 
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) canonical.setAttribute("href", canonicalUrl);
-  }, [title, description, canonicalUrl, ogType, ogImage, twitterCard]);
+  }, [title, description, canonicalUrl, ogType, ogImage, ogImageAlt, ogImageWidth, ogImageHeight, twitterCard]);
 }
