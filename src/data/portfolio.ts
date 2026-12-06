@@ -36,7 +36,8 @@ export const projects: Project[] = [
     accent: "violet",
     stack: ["React Native", "Expo", "TypeScript"],
     screenshot: { src: tenhoHome, alt: "Tela inicial do Tenho? com categorias e itens do inventário." },
-    storeUrl: "https://play.google.com/store/apps/details?id=com.altsoftwarelab.tenho&pli=1",
+    caseUrl: "/projetos/tenho",
+    storeUrl: "https://play.google.com/store/apps/details?id=com.altsoftwarelab.tenho",
   },
   { name: "Mercado!", icon: mercadoIcon, description: "Planejamento de compras pensado para tornar a rotina mais simples.", accent: "green", stack: ["React Native", "Expo", "TypeScript"] },
   {
