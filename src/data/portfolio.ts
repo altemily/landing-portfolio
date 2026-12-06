@@ -62,6 +62,8 @@ export const contactTopics = ["Sistemas web", "Apps mobile", "APIs", "Dashboards
 export const socialLinks = {
   github: "https://github.com/altemily",
   linkedin: "https://www.linkedin.com/in/arianebcarvalho/",
+  instagram: "https://www.instagram.com/builtbyariane",
+  altSoftwareLab: "https://altsoftware.com.br/",
 };
 
 export const navigation = [

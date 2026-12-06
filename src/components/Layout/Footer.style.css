@@ -3,3 +3,5 @@
 
 .footer-inner .footer-lab { display: inline; text-decoration: underline; text-underline-offset: .2em; }
 .footer-signature { margin-top: clamp(1.75rem, 4vw, 3rem); }
+.footer-signature-link { color: var(--color-primary-hover); text-decoration: none; transition: opacity 160ms ease; }
+.footer-signature-link:hover { text-decoration: underline; text-underline-offset: .25em; }
