@@ -14,3 +14,8 @@ export type SkillGroup = {
   title: string;
   skills: string[];
 };
+
+export type TechStackGroup = {
+  title: string;
+  tools: { name: string; icon?: string }[];
+};

@@ -3,7 +3,7 @@ import mercadoIcon from "../assets/mercado-icon.png";
 import rodsIcon from "../assets/appicon.png";
 import tenhoHome from "../assets/tenho-home.png";
 import rodsHome from "../assets/rods-home.png";
-import type { Project, SkillGroup } from "../types/portfolio";
+import type { Project, SkillGroup, TechStackGroup } from "../types/portfolio";
 
 export const publicEmail = "altemilyc@gmail.com";
 
@@ -44,3 +44,33 @@ export const socialLinks = {
   github: "https://github.com/altemily",
   linkedin: "https://www.linkedin.com/in/arianebcarvalho/",
 };
+
+export const techStack: TechStackGroup[] = [
+  { title: "Mobile Development", tools: [
+    { name: "React Native", icon: "react/react-original" },
+    { name: "Expo", icon: "https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/expo.svg" },
+    { name: "Kotlin", icon: "kotlin/kotlin-original" },
+    { name: "Flutter", icon: "flutter/flutter-original" },
+    { name: "TypeScript", icon: "typescript/typescript-original" },
+    { name: "Dart", icon: "dart/dart-original" },
+  ] },
+  { title: "Frontend Development", tools: [
+    { name: "React", icon: "react/react-original" },
+    { name: "JavaScript", icon: "javascript/javascript-original" },
+    { name: "HTML5", icon: "html5/html5-original" },
+    { name: "CSS3", icon: "css3/css3-original" },
+  ] },
+  { title: "Backend & Database", tools: [
+    { name: "Node.js", icon: "nodejs/nodejs-original" },
+    { name: "Supabase", icon: "supabase/supabase-original" },
+    { name: "PostgreSQL", icon: "postgresql/postgresql-original" },
+    { name: "SQL" },
+  ] },
+  { title: "Developer Tools", tools: [
+    { name: "Git", icon: "git/git-original" },
+    { name: "GitHub", icon: "github/github-original" },
+    { name: "VS Code", icon: "vscode/vscode-original" },
+    { name: "Android Studio", icon: "androidstudio/androidstudio-original" },
+    { name: "Figma", icon: "figma/figma-original" },
+  ] },
+];

@@ -4,6 +4,7 @@ import AboutSection from "../../components/sections/AboutSection";
 import ExperienceSection from "../../components/sections/ExperienceSection";
 import HeroSection from "../../components/sections/HeroSection";
 import ProjectsSection from "../../components/sections/ProjectsSection";
+import TechStackSection from "../../components/sections/TechStackSection";
 import "./Home.style.css";
 
 function Home() {
@@ -14,6 +15,7 @@ function Home() {
         <HeroSection />
         <ProjectsSection />
         <ExperienceSection />
+        <TechStackSection />
         <AboutSection />
       </main>
       <Footer />
