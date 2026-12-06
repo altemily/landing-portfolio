@@ -1,8 +1,11 @@
-import { Database } from "lucide-react";
+import { Database, Network, Webhook, type LucideIcon } from "lucide-react";
 import { techStack } from "../../data/portfolio";
+import type { SemanticIcon } from "../../types/portfolio";
 import "./TechStackSection.style.css";
 
 const iconBase = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons";
+
+const semanticIcons: Record<SemanticIcon, LucideIcon> = { api: Webhook, database: Database, "data-model": Network };
 
 function TechStackSection() {
   return (
@@ -18,15 +21,18 @@ function TechStackSection() {
             <div className="tech-stack-group" key={title}>
               <h3>{title}</h3>
               <ul>
-                {tools.map(({ name, icon }) => (
+                {tools.map(({ name, icon, semanticIcon }) => {
+                  const Semantic = semanticIcon ? semanticIcons[semanticIcon] : undefined;
+                  return (
                   <li key={name}>
                     {icon ? (
                       <img src={icon.startsWith("https://") ? icon : `${iconBase}/${icon}.svg`}
                         width={18} height={18} alt="" />
-                    ) : <Database size={18} aria-hidden="true" />}
+                    ) : Semantic ? <Semantic className="tech-semantic-icon" size={18} aria-hidden="true" /> : null}
                     {name}
                   </li>
-                ))}
+                  );
+                })}
               </ul>
             </div>
           ))}
