@@ -1,4 +1,4 @@
-import tenhoShowcase from "../assets/cases/tenho/tenho-product-showcase.png";
+import tenhoShowcase from "../assets/cases/tenho/tenho-product-showcase.webp";
 import tenhoIcon from "../assets/tenho-app-icon.png";
 import type { ProductCase, ProductCaseSlug } from "../types/caseStudy";
 
@@ -14,6 +14,8 @@ export const productCases: Partial<Record<ProductCaseSlug, ProductCase>> = {
     icon: tenhoIcon,
     heroScreenshot: {
       src: tenhoShowcase,
+      width: 1672,
+      height: 941,
       alt: "Apresentação oficial das telas do Tenho?: Dashboard de resumo, grade de inventário com busca e filtros, tela de detalhes do item e menu lateral de categorias.",
       framed: false,
     },

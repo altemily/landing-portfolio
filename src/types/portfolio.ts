@@ -4,7 +4,7 @@ export type Project = {
   featured?: boolean;
   caseUrl?: string;
   storeUrl?: string;
-  screenshot?: { src: string; alt: string };
+  screenshot?: { src: string; alt: string; width: number; height: number };
   description: string;
   accent: "violet" | "green" | "white";
   stack: string[];

@@ -15,6 +15,8 @@ export type ProductCaseArchitectureStage = {
 export type ProductCaseScreenshot = {
   src: string;
   alt: string;
+  width: number;
+  height: number;
   caption?: string;
   /** When false, renders as a full-width showcase instead of inside SmartphoneMockup. */
   framed?: boolean;

@@ -7,7 +7,7 @@ export default function SmartphoneMockup({ icon, screenshot }: SmartphoneMockupP
     <div className="smartphone-mockup">
       <div className="smartphone-screen">
         {screenshot ? (
-          <img className="project-screenshot" src={screenshot.src} alt={screenshot.alt} loading="lazy" />
+          <img className="project-screenshot" src={screenshot.src} alt={screenshot.alt} width={screenshot.width} height={screenshot.height} loading="lazy" />
         ) : (
           <img className="smartphone-brand" src={icon} alt="" width={64} height={64} />
         )}

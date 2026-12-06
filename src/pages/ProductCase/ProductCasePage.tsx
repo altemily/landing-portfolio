@@ -98,7 +98,7 @@ function ProductCasePage({ productCase }: ProductCasePageProps) {
               <div className={heroScreenshot?.framed === false ? "case-hero-visual case-hero-visual-showcase" : "case-hero-visual"}>
                 {heroScreenshot?.framed === false ? (
                   <div className="case-hero-showcase">
-                    <img src={heroScreenshot.src} alt={heroScreenshot.alt} />
+                    <img src={heroScreenshot.src} alt={heroScreenshot.alt} width={heroScreenshot.width} height={heroScreenshot.height} />
                   </div>
                 ) : (
                   <SmartphoneMockup icon={icon} screenshot={heroScreenshot} />
@@ -209,7 +209,7 @@ function ProductCasePage({ productCase }: ProductCasePageProps) {
                       shot.framed === false ? (
                         <figure className="case-showcase-item" key={shot.src}>
                           <div className="case-showcase-frame">
-                            <img src={shot.src} alt={shot.alt} loading="lazy" />
+                            <img src={shot.src} alt={shot.alt} width={shot.width} height={shot.height} loading="lazy" />
                           </div>
                           {shot.caption && <figcaption>{shot.caption}</figcaption>}
                         </figure>

@@ -1,6 +1,6 @@
 import { Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import avatar from "../../assets/avatar.png";
+import avatar from "../../assets/avatar.webp";
 import { navigation } from "../../data/portfolio";
 import { Link, useRouter } from "../../router/RouterProvider";
 import ThemeToggle from "./ThemeToggle";
@@ -48,12 +48,12 @@ function Header() {
       <nav className="nav-inner" aria-label="Navegação principal">
         {isHome ? (
           <a href="#inicio" className="nav-logo" onClick={() => setIsMenuOpen(false)}>
-            <img className="nav-mark nav-avatar" src={avatar} alt="" />
+            <img className="nav-mark nav-avatar" src={avatar} alt="" width={32} height={32} />
             <span>Ariane Carvalho</span>
           </a>
         ) : (
           <Link to="/" className="nav-logo" onClick={() => setIsMenuOpen(false)}>
-            <img className="nav-mark nav-avatar" src={avatar} alt="" />
+            <img className="nav-mark nav-avatar" src={avatar} alt="" width={32} height={32} />
             <span>Ariane Carvalho</span>
           </Link>
         )}

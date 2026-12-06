@@ -1,8 +1,8 @@
 import tenhoIcon from "../assets/tenho-app-icon.png";
 import mercadoIcon from "../assets/mercado-icon.png";
 import rodsIcon from "../assets/appicon.png";
-import tenhoHome from "../assets/tenho-home.png";
-import rodsHome from "../assets/rods-home.png";
+import tenhoHome from "../assets/tenho-home.webp";
+import rodsHome from "../assets/rods-home.webp";
 import androidStudioIcon from "../assets/tech-icons/androidstudio.svg";
 import css3Icon from "../assets/tech-icons/css3.svg";
 import dartIcon from "../assets/tech-icons/dart.svg";
@@ -40,7 +40,7 @@ export const projects: Project[] = [
     description: "Inventário pessoal para manter o que você tem organizado e fácil de encontrar.",
     accent: "violet",
     stack: ["React Native", "Expo", "TypeScript"],
-    screenshot: { src: tenhoHome, alt: "Tela inicial do Tenho? com categorias e itens do inventário." },
+    screenshot: { src: tenhoHome, width: 863, height: 1822, alt: "Tela inicial do Tenho? com categorias e itens do inventário." },
     caseUrl: "/projetos/tenho",
     storeUrl: "https://play.google.com/store/apps/details?id=com.altsoftwarelab.tenho",
   },
@@ -51,7 +51,7 @@ export const projects: Project[] = [
     description: "Agente financeiro pessoal para acompanhar e organizar as finanças.",
     accent: "white",
     stack: ["React Native", "TypeScript", "Supabase"],
-    screenshot: { src: rodsHome, alt: "Tela inicial do RODS com o resumo mensal do fluxo de caixa." },
+    screenshot: { src: rodsHome, width: 863, height: 1822, alt: "Tela inicial do RODS com o resumo mensal do fluxo de caixa." },
   },
 ];
 
