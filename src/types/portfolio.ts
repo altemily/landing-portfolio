@@ -15,7 +15,21 @@ export type SkillGroup = {
   skills: string[];
 };
 
+export type SemanticIcon = "api" | "database" | "data-model";
+
 export type TechStackGroup = {
   title: string;
-  tools: { name: string; icon?: string }[];
+  tools: { name: string; icon?: string; semanticIcon?: SemanticIcon }[];
+};
+
+export type Experience = {
+  company: string;
+  role: string;
+  period?: string;
+  context: string[];
+  description: string;
+  /** Technologies and skills, shown as compact tags. */
+  tags: string[];
+  projects?: { name: string; description: string }[];
+  link?: { label: string; href: string };
 };

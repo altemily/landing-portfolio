@@ -3,7 +3,7 @@ import mercadoIcon from "../assets/mercado-icon.png";
 import rodsIcon from "../assets/appicon.png";
 import tenhoHome from "../assets/tenho-home.png";
 import rodsHome from "../assets/rods-home.png";
-import type { Project, SkillGroup, TechStackGroup } from "../types/portfolio";
+import type { Experience, Project, SkillGroup, TechStackGroup } from "../types/portfolio";
 
 export const publicEmail = "altemilyc@gmail.com";
 
@@ -59,20 +59,25 @@ export const techStack: TechStackGroup[] = [
     { name: "Expo", icon: "https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/expo.svg" },
     { name: "Kotlin", icon: "kotlin/kotlin-original" },
     { name: "Flutter", icon: "flutter/flutter-original" },
-    { name: "TypeScript", icon: "typescript/typescript-original" },
     { name: "Dart", icon: "dart/dart-original" },
+    { name: "TypeScript", icon: "typescript/typescript-original" },
   ] },
   { title: "Frontend Development", tools: [
     { name: "React", icon: "react/react-original" },
     { name: "JavaScript", icon: "javascript/javascript-original" },
     { name: "HTML5", icon: "html5/html5-original" },
     { name: "CSS3", icon: "css3/css3-original" },
+    { name: "Tailwind CSS", icon: "tailwindcss/tailwindcss-original" },
   ] },
-  { title: "Backend & Database", tools: [
+  { title: "Backend & Automation", tools: [
     { name: "Node.js", icon: "nodejs/nodejs-original" },
-    { name: "Supabase", icon: "supabase/supabase-original" },
+    { name: "Python", icon: "python/python-original" },
+    { name: "APIs REST", semanticIcon: "api" },
+  ] },
+  { title: "Database & Data", tools: [
     { name: "PostgreSQL", icon: "postgresql/postgresql-original" },
-    { name: "SQL" },
+    { name: "SQL", semanticIcon: "database" },
+    { name: "Modelagem de dados", semanticIcon: "data-model" },
   ] },
   { title: "Developer Tools", tools: [
     { name: "Git", icon: "git/git-original" },
@@ -81,4 +86,37 @@ export const techStack: TechStackGroup[] = [
     { name: "Android Studio", icon: "androidstudio/androidstudio-original" },
     { name: "Figma", icon: "figma/figma-original" },
   ] },
+];
+
+export const experiences: Experience[] = [
+  {
+    company: "Grupo G Trigueiro",
+    role: "Full Stack Developer",
+    period: "2026 – Atual",
+    context: ["Saúde pública", "Desenvolvimento de software"],
+    description: "Desenvolvimento e evolução de aplicações mobile voltadas à saúde pública, com atuação na implementação de interfaces, integração de serviços e manutenção de funcionalidades. Foco em qualidade de código, usabilidade e experiência do usuário.",
+    tags: ["React Native", "TypeScript", "Tailwind CSS", "Flutter", "Dart"],
+  },
+  {
+    company: "Senac Labs EduTech",
+    role: "Software Developer",
+    period: "2024 – 2026",
+    context: ["Educação", "Tecnologia e inovação"],
+    description: "Desenvolvimento de aplicações web e mobile, automação de processos institucionais, integração de APIs e implementação de soluções utilizadas em ambientes reais. Atuação como Scrum Master e liderança do desenvolvimento frontend de aplicações mobile.",
+    tags: ["React Native", "JavaScript", "Python", "TypeScript", "APIs REST", "Scrum"],
+    projects: [
+      { name: "Contador Semana S", description: "desenvolvimento de aplicação institucional." },
+      { name: "EduTech Facilita", description: "solução voltada ao apoio operacional." },
+      { name: "SISPMP", description: "liderança frontend mobile e atuação como Scrum Master." },
+      { name: "Automações", description: "automação de processos e rotinas institucionais." },
+    ],
+  },
+  {
+    company: "Alt. Software Lab",
+    role: "Founder & Mobile Software Developer",
+    context: ["Engenharia de software", "Desenvolvimento de produtos"],
+    description: "Idealização, arquitetura e desenvolvimento de produtos digitais autorais, conduzindo todo o ciclo de desenvolvimento, da concepção à distribuição. Atuação em desenvolvimento mobile, integração de sistemas, persistência de dados, testes e experiência do usuário.",
+    tags: ["React Native", "Expo", "TypeScript", "Node.js", "PostgreSQL", "APIs REST"],
+    link: { label: "altsoftware.com.br", href: "https://altsoftware.com.br/" },
+  },
 ];
