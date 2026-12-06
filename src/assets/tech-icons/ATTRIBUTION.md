@@ -7,7 +7,7 @@ All technology icons in this directory are served locally as static assets.
 ## Devicon v2.16.0
 
 - Source: https://github.com/devicons/devicon (tag `v2.16.0`)
-- Files: `androidstudio.svg`, `css3.svg`, `dart.svg`, `figma.svg`, `flutter.svg`, `git.svg`, `github.svg`, `html5.svg`, `javascript.svg`, `kotlin.svg`, `nodejs.svg`, `postgresql.svg`, `python.svg`, `react.svg`, `tailwindcss.svg`, `typescript.svg`, `vscode.svg`
+- Files: `androidstudio.svg`, `css3.svg`, `dart.svg`, `docker.svg`, `express.svg`, `figma.svg`, `firebase.svg`, `flutter.svg`, `git.svg`, `github.svg`, `html5.svg`, `javascript.svg`, `kotlin.svg`, `nestjs.svg`, `nodejs.svg`, `postgresql.svg`, `prisma.svg`, `python.svg`, `react.svg`, `tailwindcss.svg`, `typescript.svg`, `vscode.svg`
 
 ### License
 
