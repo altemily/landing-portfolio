@@ -1,15 +1,12 @@
 export type Project = {
-  number: string;
   name: string;
-  subtitle: string;
+  icon: string;
+  featured?: boolean;
+  caseUrl?: string;
+  storeUrl?: string;
   description: string;
-  summary?: string;
-  image?: string;
-  tags: Array<{ label: string; tone?: "tan" | "purple" | "green" }>;
+  accent: "violet" | "green" | "white";
   stack: string[];
-  impact?: string;
-  confidential?: boolean;
-  cta?: { label: string; href: string };
 };
 
 export type SkillGroup = {

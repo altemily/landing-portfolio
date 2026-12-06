@@ -3,27 +3,7 @@ import ProjectCard from "../projects/ProjectCard";
 import "./ProjectsSection.style.css";
 
 function ProjectsSection() {
-  return (
-    <section className="sec" id="projetos">
-      <div className="wrap">
-        <div className="projects-header">
-          <div>
-            <span className="sec-num">— 01</span>
-            <h2 className="sec-title">
-              Projetos com  <em>propósito</em>
-            </h2>
-            <p className="sec-sub">Sistemas reais. Em produção. Para organizações reais.</p>
-          </div>
-        </div>
-
-        <div className="proj-list">
-          {projects.map((project) => (
-            <ProjectCard project={project} key={project.number} />
-          ))}
-        </div>
-      </div>
-    </section>
-  );
+  return <section className="projects-section" id="projetos" aria-labelledby="projects-title"><div className="wrap"><div className="projects-heading"><p className="section-label">01 / Projetos em destaque</p><h2 id="projects-title">Produtos pensados para<br />a vida <span>real.</span></h2><p>Ideias autorais transformadas em experiências mobile simples, úteis e consistentes.</p></div><div className="projects-list">{projects.map((project) => <ProjectCard project={project} key={project.name} />)}</div></div></section>;
 }
 
 export default ProjectsSection;
