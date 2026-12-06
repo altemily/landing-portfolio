@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://altemily.github.io/landing-portfolio/sitemap.xml

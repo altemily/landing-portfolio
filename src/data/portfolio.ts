@@ -1,127 +1,154 @@
-import type { Project, SkillGroup } from "../types/portfolio";
+import tenhoIcon from "../assets/tenho-app-icon.png";
+import mercadoIcon from "../assets/mercado-icon.png";
+import rodsIcon from "../assets/appicon.png";
+import tenhoHome from "../assets/tenho-home.webp";
+import rodsHome from "../assets/rods-home.webp";
+import androidStudioIcon from "../assets/tech-icons/androidstudio.svg";
+import css3Icon from "../assets/tech-icons/css3.svg";
+import dartIcon from "../assets/tech-icons/dart.svg";
+import dockerIcon from "../assets/tech-icons/docker.svg";
+import expoIcon from "../assets/tech-icons/expo.svg";
+import expressIcon from "../assets/tech-icons/express.svg";
+import figmaIcon from "../assets/tech-icons/figma.svg";
+import firebaseIcon from "../assets/tech-icons/firebase.svg";
+import flutterIcon from "../assets/tech-icons/flutter.svg";
+import gitIcon from "../assets/tech-icons/git.svg";
+import githubIcon from "../assets/tech-icons/github.svg";
+import html5Icon from "../assets/tech-icons/html5.svg";
+import javascriptIcon from "../assets/tech-icons/javascript.svg";
+import kotlinIcon from "../assets/tech-icons/kotlin.svg";
+import nestjsIcon from "../assets/tech-icons/nestjs.svg";
+import nodejsIcon from "../assets/tech-icons/nodejs.svg";
+import postgresqlIcon from "../assets/tech-icons/postgresql.svg";
+import prismaIcon from "../assets/tech-icons/prisma.svg";
+import pythonIcon from "../assets/tech-icons/python.svg";
+import reactIcon from "../assets/tech-icons/react.svg";
+import tailwindIcon from "../assets/tech-icons/tailwindcss.svg";
+import typescriptIcon from "../assets/tech-icons/typescript.svg";
+import vscodeIcon from "../assets/tech-icons/vscode.svg";
+import type { Experience, Project, TechStackGroup } from "../types/portfolio";
 
-import sispmpLogin from "../assets/sispmp-login.png";
-import gapeLogin from "../assets/gape-login.png";
-import stashhubLogin from "../assets/stashhub-login.png";
-import aprumaStyleGuide from "../assets/Apruma-style-guide.png";
-import contadorSemanaS from "../assets/contador-semana-s.png";
-
-export const technologyItems = [
-  "React",
-  "React Native",
-  "TypeScript",
-  "Node.js",
-  "NestJS",
-  "PostgreSQL",
-  "APIs REST",
-  "Figma",
-  "Design Systems",
-  "UX/UI",
-  "MVPs",
-];
+export const publicEmail = "altemilyc@gmail.com";
 
 export const projects: Project[] = [
   {
-    number: "001",
-    name: "SISPMP",
-    subtitle: "Sistema Patrulha Maria da Penha",
-    description:
-      "Aplicação mobile desenvolvida para a Polícia Militar do RN. Gerencia registros e acompanhamentos da Patrulha Maria da Penha, com autenticação segura, cadastros e interface pensada para uso em campo por agentes.",
-    summary:
-      "Atuei como analista de requisitos, líder frontend e Scrum Master, conectando necessidades de campo, organização do time e experiência mobile para entregar uma solução clara, segura e útil para os agentes.",
-    tags: [
-      { label: "Senac RN · Projeto Integrador" },
-      { label: "Governo · PMRN", tone: "purple" },
-      { label: "Impacto social", tone: "green" },
-    ],
-    stack: ["React Native", "TypeScript", "Mobile", "Sistema institucional"],
-    impact: "Sistema em uso ativo pela PMRN — impacto social direto",
-    confidential: false,
-    cta: { label: "Ver projeto", href: sispmpLogin },
+    name: "Tenho?",
+    icon: tenhoIcon,
+    featured: true,
+    description: "Inventário pessoal para manter o que você tem organizado e fácil de encontrar.",
+    accent: "violet",
+    stack: ["React Native", "Expo", "TypeScript"],
+    screenshot: { src: tenhoHome, width: 863, height: 1822, alt: "Tela inicial do Tenho? com categorias e itens do inventário." },
+    caseUrl: "/projetos/tenho",
+    storeUrl: "https://play.google.com/store/apps/details?id=com.altsoftwarelab.tenho",
   },
+  { name: "Mercado!", icon: mercadoIcon, description: "Planejamento de compras pensado para tornar a rotina mais simples.", accent: "green", stack: ["React Native", "Expo", "TypeScript"] },
   {
-    number: "002",
-    name: "GAPE",
-    subtitle: "Gestão de Alta Performance Estudantil",
-    description:
-      "Sistema web interno do Senac RN para acompanhamento pedagógico do Ensino Médio. Permite o lançamento de notas pelos professores, visualização de métricas de desempenho por turma, evolução trimestral e acesso do aluno ao próprio boletim para download.",
-    summary:
-      "Atuei como desenvolvedora FullStack, conectando interface, dados e regras da aplicação para apoiar professores, gestão pedagógica e alunos em um fluxo mais claro de acompanhamento acadêmico.",
-    tags: [{ label: "Senac RN · Interno" }, { label: "Educação" }],
-    stack: ["React", "TypeScript", "Dashboard", "Produto interno"],
-    confidential: false,
-    cta: { label: "Ver projeto", href: gapeLogin },
-  },
-  {
-    number: "003",
-    name: "StashHub",
-    subtitle: "App de inventário pessoal",
-    description:
-      "Produto autoral para organizar itens, coleções e inventário pessoal. A proposta une cadastro de objetos, autenticação, interface mobile e uma experiência visual simples para transformar organização em algo mais leve e bonito.",
-    summary:
-      "Projeto autoral em desenvolvimento, criado para explorar organização pessoal de um jeito mais visual, simples e agradável de manter no dia a dia.",
-    tags: [
-      { label: "Produto próprio", tone: "tan" },
-      { label: "Mobile" },
-    ],
-    stack: ["React Native", "Expo", "TypeScript", "Produto digital"],
-    cta: { label: "Ver projeto", href: stashhubLogin },
-  },
-  {
-    number: "004",
-    name: "Apruma!",
-    subtitle: "Design System — App de Gestão de Obra",
-    description:
-      "Design System completo para app de gestão de reforma residencial. Paleta com 5 ramps, tipografia editorial, componentes, formulários, navegação e tela de dashboard funcional no Figma.",
-    summary:
-      "A proposta foi criar uma base visual consistente para um produto mobile, definindo identidade, componentes e padrões de interface antes da implementação.",
-    tags: [
-      { label: "Design System", tone: "tan" },
-      { label: "Produto próprio" },
-    ],
-    stack: ["Figma", "Design System", "UX/UI", "Produto digital"],
-    cta: { label: "Ver protótipo", href: aprumaStyleGuide },
-  },
-  {
-    number: "005",
-    name: "Contador Semana S",
-    subtitle: "Sistema de Contagem de Visitantes em Tempo Real",
-    description:
-      "Aplicação web para contagem e análise de visitantes nos espaços do evento Semana S do Senac RN. Dados sincronizados por estande para equipes de campo.",
-    summary:
-      "Sistema criado para apoiar equipes durante o evento, facilitando registros por espaço e oferecendo uma visão consolidada dos visitantes em tempo real.",
-    tags: [{ label: "Senac RN · Evento" }],
-    stack: ["React", "Dashboard", "Dados em tempo real"],
-    impact: "3.373 visitantes registrados no evento",
-    confidential: false,
-    cta: { label: "Ver dashboard", href: contadorSemanaS },
+    name: "RODS",
+    icon: rodsIcon,
+    description: "Agente financeiro pessoal para acompanhar e organizar as finanças.",
+    accent: "white",
+    stack: ["React Native", "TypeScript", "Supabase"],
+    screenshot: { src: rodsHome, width: 863, height: 1822, alt: "Tela inicial do RODS com o resumo mensal do fluxo de caixa." },
   },
 ];
 
-export const skillGroups: SkillGroup[] = [
-  {
-    title: "Frontend & Interface",
-    skills: ["React", "TypeScript", "JavaScript", "HTML", "CSS"],
-  },
-  {
-    title: "Backend & Dados",
-    skills: ["Node.js", "NestJS", "APIs REST", "PostgreSQL", "SQL"],
-  },
-  {
-    title: "Mobile",
-    skills: ["React Native", "Expo"],
-  },
-  {
-    title: "Design & Produto",
-    skills: ["Figma", "UX/UI", "Design Systems", "Prototipagem"],
-  },
+export const socialLinks = {
+  github: "https://github.com/altemily",
+  linkedin: "https://www.linkedin.com/in/arianebcarvalho/",
+  instagram: "https://www.instagram.com/builtbyariane",
+  altSoftwareLab: "https://altsoftware.com.br/",
+};
+
+export const navigation = [
+  { id: "inicio", label: "Início" },
+  { id: "projetos", label: "Projetos" },
+  { id: "experiencia", label: "Experiência" },
+  { id: "stack", label: "Stack" },
+  { id: "contato", label: "Contato" },
 ];
 
-export const contactTopics = [
-  "Sistemas web",
-  "Apps mobile",
-  "APIs",
-  "Dashboards",
-  "Prototipagem",
-  "MVPs",
+export const techStack: TechStackGroup[] = [
+  { title: "Mobile Development", tools: [
+    { name: "React Native", icon: reactIcon },
+    { name: "Expo", icon: expoIcon, invertInDark: true },
+    { name: "Kotlin", icon: kotlinIcon },
+    { name: "Flutter", icon: flutterIcon },
+    { name: "Dart", icon: dartIcon },
+    { name: "TypeScript", icon: typescriptIcon },
+  ] },
+  { title: "Frontend Development", tools: [
+    { name: "React", icon: reactIcon },
+    { name: "JavaScript", icon: javascriptIcon },
+    { name: "HTML5", icon: html5Icon },
+    { name: "CSS3", icon: css3Icon },
+    { name: "Tailwind CSS", icon: tailwindIcon },
+  ] },
+  { title: "Backend Development", tools: [
+    { name: "Node.js", icon: nodejsIcon },
+    { name: "Express", icon: expressIcon, invertInDark: true },
+    { name: "NestJS", icon: nestjsIcon },
+    { name: "Python", icon: pythonIcon },
+    { name: "APIs REST", semanticIcon: "api" },
+    { name: "Webhooks", semanticIcon: "webhook" },
+    { name: "Autenticação e autorização", semanticIcon: "auth" },
+    { name: "Integração de sistemas", semanticIcon: "integration" },
+  ] },
+  { title: "Database & Data", tools: [
+    { name: "PostgreSQL", icon: postgresqlIcon },
+    { name: "SQL", semanticIcon: "database" },
+    { name: "Prisma", icon: prismaIcon, invertInDark: true },
+    { name: "Firestore", icon: firebaseIcon },
+    { name: "Modelagem de dados", semanticIcon: "data-model" },
+    { name: "Migrations", semanticIcon: "migrations" },
+  ] },
+  { title: "Automation & Quality", tools: [
+    { name: "Automação com Python", semanticIcon: "automation" },
+    { name: "Processamento de dados", semanticIcon: "data-processing" },
+    { name: "Testes automatizados", semanticIcon: "testing" },
+    { name: "Tratamento de erros", semanticIcon: "error-handling" },
+    { name: "Idempotência", semanticIcon: "idempotency" },
+  ] },
+  { title: "Developer Tools", tools: [
+    { name: "Git", icon: gitIcon },
+    { name: "GitHub", icon: githubIcon, invertInDark: true },
+    { name: "VS Code", icon: vscodeIcon },
+    { name: "Android Studio", icon: androidStudioIcon },
+    { name: "Figma", icon: figmaIcon },
+    { name: "Docker", icon: dockerIcon },
+    { name: "Docker Compose", semanticIcon: "containers" },
+  ] },
+];
+
+export const experiences: Experience[] = [
+  {
+    company: "Grupo G Trigueiro",
+    role: "Full Stack Developer",
+    period: "2026 – Atual",
+    context: ["Saúde pública", "Desenvolvimento de software"],
+    description: "Desenvolvimento e evolução de aplicações mobile voltadas à saúde pública, com atuação na implementação de interfaces, integração de serviços e manutenção de funcionalidades. Foco em qualidade de código, usabilidade e experiência do usuário.",
+    tags: ["React Native", "TypeScript", "Tailwind CSS", "Flutter", "Dart"],
+  },
+  {
+    company: "Senac Labs EduTech",
+    role: "Software Developer",
+    period: "2024 – 2026",
+    context: ["Educação", "Tecnologia e inovação"],
+    description: "Desenvolvimento de aplicações web e mobile, automação de processos institucionais, integração de APIs e implementação de soluções utilizadas em ambientes reais. Atuação como Scrum Master e liderança do desenvolvimento frontend de aplicações mobile.",
+    tags: ["React Native", "JavaScript", "Python", "TypeScript", "APIs REST", "Scrum"],
+    projects: [
+      { name: "Contador Semana S", description: "desenvolvimento de aplicação institucional." },
+      { name: "EduTech Facilita", description: "solução voltada ao apoio operacional." },
+      { name: "SISPMP", description: "liderança frontend mobile e atuação como Scrum Master." },
+      { name: "Automações", description: "automação de processos e rotinas institucionais." },
+    ],
+  },
+  {
+    company: "Alt. Software Lab",
+    role: "Founder & Mobile Software Developer",
+    context: ["Engenharia de software", "Desenvolvimento de produtos"],
+    description: "Idealização, arquitetura e desenvolvimento de produtos digitais autorais, conduzindo todo o ciclo de desenvolvimento, da concepção à distribuição. Atuação em desenvolvimento mobile, integração de sistemas, persistência de dados, testes e experiência do usuário.",
+    tags: ["React Native", "Expo", "TypeScript", "Node.js", "PostgreSQL", "APIs REST"],
+    link: { label: "altsoftware.com.br", href: "https://altsoftware.com.br/" },
+  },
 ];

@@ -1,18 +1,43 @@
 export type Project = {
-  number: string;
   name: string;
-  subtitle: string;
+  icon: string;
+  featured?: boolean;
+  caseUrl?: string;
+  storeUrl?: string;
+  screenshot?: { src: string; alt: string; width: number; height: number };
   description: string;
-  summary?: string;
-  image?: string;
-  tags: Array<{ label: string; tone?: "tan" | "purple" | "green" }>;
+  accent: "violet" | "green" | "white";
   stack: string[];
-  impact?: string;
-  confidential?: boolean;
-  cta?: { label: string; href: string };
 };
 
-export type SkillGroup = {
+export type SemanticIcon =
+  | "api"
+  | "webhook"
+  | "auth"
+  | "integration"
+  | "database"
+  | "data-model"
+  | "migrations"
+  | "automation"
+  | "data-processing"
+  | "testing"
+  | "error-handling"
+  | "idempotency"
+  | "containers";
+
+export type TechStackGroup = {
   title: string;
-  skills: string[];
+  tools: { name: string; icon?: string; semanticIcon?: SemanticIcon; invertInDark?: boolean }[];
+};
+
+export type Experience = {
+  company: string;
+  role: string;
+  period?: string;
+  context: string[];
+  description: string;
+  /** Technologies and skills, shown as compact tags. */
+  tags: string[];
+  projects?: { name: string; description: string }[];
+  link?: { label: string; href: string };
 };

@@ -3,21 +3,73 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#16171a" />
 
+    <title>Ariane Carvalho | Mobile Software Developer</title>
     <meta
       name="description"
-      content="Portfólio de Ariane Carvalho, desenvolvedora FullStack & Mobile com olhar de produto e design."
+      content="Desenvolvedora de software mobile com experiência Full Stack e fundadora da Alt. Software Lab. Desenvolvimento de aplicativos e produtos digitais para necessidades reais."
     />
 
-    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="canonical" href="https://altemily.github.io/landing-portfolio/" />
 
-    <title>Ariane Carvalho — Desenvolvedora FullStack & Mobile</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Ariane Carvalho" />
+    <meta property="og:title" content="Ariane Carvalho | Mobile Software Developer" />
+    <meta
+      property="og:description"
+      content="Desenvolvedora de software mobile com experiência Full Stack e fundadora da Alt. Software Lab. Desenvolvimento de aplicativos e produtos digitais para necessidades reais."
+    />
+    <meta property="og:url" content="https://altemily.github.io/landing-portfolio/" />
+    <meta property="og:image" content="https://altemily.github.io/landing-portfolio/og-avatar.png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta property="og:image:alt" content="Avatar de Ariane Carvalho" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Ariane Carvalho | Mobile Software Developer" />
+    <meta
+      name="twitter:description"
+      content="Desenvolvedora de software mobile com experiência Full Stack e fundadora da Alt. Software Lab. Desenvolvimento de aplicativos e produtos digitais para necessidades reais."
+    />
+    <meta name="twitter:image" content="https://altemily.github.io/landing-portfolio/og-avatar.png" />
+
+    <script>
+      /* Applies the saved theme before first paint. Keep in sync with src/theme/theme.ts. */
+      (function () {
+        var theme = "dark";
+        try {
+          if (localStorage.getItem("theme") === "light") theme = "light";
+        } catch (e) {}
+        document.documentElement.dataset.theme = theme;
+        var themeColor = document.querySelector('meta[name="theme-color"]');
+        if (themeColor) themeColor.setAttribute("content", theme === "light" ? "#f4f5f7" : "#16171a");
+      })();
+      /* Restores SPA route after GitHub Pages 404 fallback. */
+      (function () {
+        try {
+          var redirect = sessionStorage.getItem("spa-redirect");
+          if (redirect) {
+            sessionStorage.removeItem("spa-redirect");
+            if (redirect.indexOf("%BASE_URL%") === 0) {
+              history.replaceState(null, "", redirect);
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=DM+Sans:wght@300;400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap"
       rel="stylesheet"
     />
   </head>
