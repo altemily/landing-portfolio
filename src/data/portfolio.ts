@@ -26,11 +26,9 @@ import reactIcon from "../assets/tech-icons/react.svg";
 import tailwindIcon from "../assets/tech-icons/tailwindcss.svg";
 import typescriptIcon from "../assets/tech-icons/typescript.svg";
 import vscodeIcon from "../assets/tech-icons/vscode.svg";
-import type { Experience, Project, SkillGroup, TechStackGroup } from "../types/portfolio";
+import type { Experience, Project, TechStackGroup } from "../types/portfolio";
 
 export const publicEmail = "altemilyc@gmail.com";
-
-export const technologyItems = ["React", "React Native", "TypeScript", "Node.js", "NestJS", "PostgreSQL", "APIs REST", "Figma", "Design Systems", "UX/UI", "MVPs"];
 
 export const projects: Project[] = [
   {
@@ -54,15 +52,6 @@ export const projects: Project[] = [
     screenshot: { src: rodsHome, width: 863, height: 1822, alt: "Tela inicial do RODS com o resumo mensal do fluxo de caixa." },
   },
 ];
-
-export const skillGroups: SkillGroup[] = [
-  { title: "Frontend & Interface", skills: ["React", "TypeScript", "JavaScript", "HTML", "CSS"] },
-  { title: "Backend & Dados", skills: ["Node.js", "NestJS", "APIs REST", "PostgreSQL", "SQL"] },
-  { title: "Mobile", skills: ["React Native", "Expo"] },
-  { title: "Design & Produto", skills: ["Figma", "UX/UI", "Design Systems", "Prototipagem"] },
-];
-
-export const contactTopics = ["Sistemas web", "Apps mobile", "APIs", "Dashboards", "Prototipagem", "MVPs"];
 
 export const socialLinks = {
   github: "https://github.com/altemily",

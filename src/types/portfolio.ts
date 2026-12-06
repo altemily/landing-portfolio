@@ -10,11 +10,6 @@ export type Project = {
   stack: string[];
 };
 
-export type SkillGroup = {
-  title: string;
-  skills: string[];
-};
-
 export type SemanticIcon =
   | "api"
   | "webhook"
