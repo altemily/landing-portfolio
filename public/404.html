@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      /* Redirects direct SPA routes on GitHub Pages back to the app entry point. */
+      (function () {
+        var base = "/landing-portfolio/";
+        var target = location.pathname + location.search + location.hash;
+        try {
+          sessionStorage.setItem("spa-redirect", target);
+        } catch (e) {}
+        location.replace(base);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

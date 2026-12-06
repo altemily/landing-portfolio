@@ -20,6 +20,18 @@
         } catch (e) {}
         document.documentElement.dataset.theme = theme;
       })();
+      /* Restores SPA route after GitHub Pages 404 fallback. */
+      (function () {
+        try {
+          var redirect = sessionStorage.getItem("spa-redirect");
+          if (redirect) {
+            sessionStorage.removeItem("spa-redirect");
+            if (redirect.indexOf("%BASE_URL%") === 0) {
+              history.replaceState(null, "", redirect);
+            }
+          }
+        } catch (e) {}
+      })();
     </script>
 
     <title>Ariane Carvalho — Desenvolvedora FullStack & Mobile</title>

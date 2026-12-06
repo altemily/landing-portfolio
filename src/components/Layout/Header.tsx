@@ -2,15 +2,23 @@ import { Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import avatar from "../../assets/avatar.png";
 import { navigation } from "../../data/portfolio";
+import { Link, useRouter } from "../../router/RouterProvider";
 import ThemeToggle from "./ThemeToggle";
 import "./Header.style.css";
 
 function Header() {
+  const { route } = useRouter();
+  const isHome = route === "/";
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [active, setActive] = useState("inicio");
+  const [active, setActive] = useState(isHome ? "inicio" : "projetos");
   const toggle = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
+    if (!isHome) {
+      setActive("projetos");
+      return;
+    }
+
     function syncActive() {
       const offset = document.querySelector(".site-header")?.getBoundingClientRect().height ?? 0;
       const visible = [...navigation].reverse().find(({ id }) => {
@@ -28,7 +36,7 @@ function Header() {
       window.removeEventListener("scroll", syncActive);
       window.removeEventListener("resize", syncActive);
     };
-  }, []);
+  }, [isHome]);
 
   return (
     <header className="site-header" onKeyDown={(event) => {
@@ -38,21 +46,34 @@ function Header() {
       }
     }}>
       <nav className="nav-inner" aria-label="Navegação principal">
-        <a href="#inicio" className="nav-logo" onClick={() => setIsMenuOpen(false)}>
-          <img className="nav-mark nav-avatar" src={avatar} alt="" />
-          <span>Ariane Carvalho</span>
-        </a>
+        {isHome ? (
+          <a href="#inicio" className="nav-logo" onClick={() => setIsMenuOpen(false)}>
+            <img className="nav-mark nav-avatar" src={avatar} alt="" />
+            <span>Ariane Carvalho</span>
+          </a>
+        ) : (
+          <Link to="/" className="nav-logo" onClick={() => setIsMenuOpen(false)}>
+            <img className="nav-mark nav-avatar" src={avatar} alt="" />
+            <span>Ariane Carvalho</span>
+          </Link>
+        )}
         <div className={isMenuOpen ? "nav-panel is-open" : "nav-panel"} id="main-menu">
           <ul className="nav-links">
             {navigation.map(({ id, label }) => (
               <li key={id}>
-                <a href={`#${id}`} aria-current={active === id ? "location" : undefined}
-                  onClick={() => {
-                    setIsMenuOpen(false);
-                    const destination = document.getElementById(id);
-                    destination?.setAttribute("tabindex", "-1");
-                    destination?.focus({ preventScroll: true });
-                  }}>{label}</a>
+                {isHome || id === "contato" ? (
+                  <a href={`#${id}`} aria-current={active === id ? "location" : undefined}
+                    onClick={() => {
+                      setIsMenuOpen(false);
+                      const destination = document.getElementById(id);
+                      destination?.setAttribute("tabindex", "-1");
+                      destination?.focus({ preventScroll: true });
+                    }}>{label}</a>
+                ) : (
+                  <Link to="/" hash={id === "inicio" ? undefined : id}
+                    aria-current={active === id ? "location" : undefined}
+                    onClick={() => setIsMenuOpen(false)}>{label}</Link>
+                )}
               </li>
             ))}
           </ul>
