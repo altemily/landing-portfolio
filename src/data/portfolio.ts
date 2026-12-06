@@ -45,6 +45,14 @@ export const socialLinks = {
   linkedin: "https://www.linkedin.com/in/arianebcarvalho/",
 };
 
+export const navigation = [
+  { id: "inicio", label: "Início" },
+  { id: "projetos", label: "Projetos" },
+  { id: "experiencia", label: "Experiência" },
+  { id: "stack", label: "Stack" },
+  { id: "contato", label: "Contato" },
+];
+
 export const techStack: TechStackGroup[] = [
   { title: "Mobile Development", tools: [
     { name: "React Native", icon: "react/react-original" },
