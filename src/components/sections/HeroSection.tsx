@@ -1,53 +1,7 @@
-import { ArrowRight, Download } from "lucide-react";
+import avatar from "../../assets/avatar.png";
+import {ArrowDownRight,Code2, Github, Linkedin, Smartphone} from "lucide-react";
+import { socialLinks } from "../../data/portfolio";
 import "./HeroSection.style.css";
-
-function HeroSection() {
-  return (
-    <section className="hero">
-      <div className="wrap">
-        <div className="hero-inner">
-          <div className="hero-content">
-            <div className="hero-eyebrow">
-              Desenvolvedora FullStack & Mobile · Produto · Design
-            </div>
-
-            <h1>
-              Dev & product <em>builder</em>
-              <br />
-              <span className="serif-light hero-kicker">
-                Código, produto e design para tirar ideias do papel.
-              </span>
-            </h1>
-
-            <p className="hero-desc">
-              Desenvolvedora FullStack & Mobile com olhar de produto, design e
-              entrega real. Pronta para atuar em times, produtos e projetos
-              estratégicos.
-            </p>
-
-            <div className="hero-actions">
-              <a href="#projetos" className="btn-dark">
-                Ver projetos <ArrowRight size={14} strokeWidth={2.5} />
-              </a>
-
-              <a href="#contato" className="btn-outline">
-                Entrar em contato
-              </a>
-
-              <a
-                href={`${import.meta.env.BASE_URL}Ariane-Carvalho-CV.pdf`}
-                className="btn-cv"
-                download
-              >
-                <Download size={14} />
-                Baixar currículo
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
+const technologies=["React Native","Expo","TypeScript","Kotlin","Flutter","Supabase"];
+function HeroSection(){return <section className="hero" aria-labelledby="hero-title"><div className="wrap hero-grid"><div className="hero-content"><p className="hero-role"><span aria-hidden="true"/>Mobile Software Developer</p><h1 id="hero-title">Building real<br/><span>mobile products.</span></h1><p className="hero-kicker">From idea to everyday use.</p><p className="hero-description">Desenvolvo aplicativos móveis com foco em produto, experiência do usuário e soluções para problemas reais do dia a dia.</p><div className="hero-actions"><a className="button button-primary" href="#projetos">Ver projetos <ArrowDownRight aria-hidden="true"/></a><a className="button button-secondary" href="https://github.com/altemily" target="_blank" rel="noreferrer">GitHub <Github aria-hidden="true"/></a></div><ul className="hero-tech" aria-label="Tecnologias principais">{technologies.map(item=><li key={item}>{item}</li>)}</ul></div><div className="hero-profile"><div className="hero-visual"><div className="avatar-frame"><img className="hero-avatar" src={avatar} alt="Avatar de Ariane Carvalho" /></div><Code2 className="visual-icon visual-icon-code" aria-hidden="true"/><Smartphone className="visual-icon visual-icon-phone" aria-hidden="true"/></div><nav className="hero-socials" aria-label="Perfis sociais"><a href={socialLinks.github} target="_blank" rel="noreferrer"><Github aria-hidden="true" /> GitHub</a><a href={socialLinks.linkedin} target="_blank" rel="noreferrer"><Linkedin aria-hidden="true" /> LinkedIn</a></nav></div></div></section>}
 export default HeroSection;

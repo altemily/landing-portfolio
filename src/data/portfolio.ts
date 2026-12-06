@@ -125,3 +125,8 @@ export const contactTopics = [
   "Prototipagem",
   "MVPs",
 ];
+
+export const socialLinks = {
+  github: "https://github.com/altemily",
+  linkedin: "https://www.linkedin.com/in/arianebcarvalho/",
+};
