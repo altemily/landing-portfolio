@@ -1,5 +1,5 @@
 import { Download, Github, Instagram, Linkedin, Mail } from "lucide-react";
-import { contactTopics } from "../../data/portfolio";
+import { contactTopics, publicEmail } from "../../data/portfolio";
 import "./ContactSection.style.css";
 
 function ContactSection() {
@@ -29,9 +29,9 @@ function ContactSection() {
             </div>
           </div>
           <div className="contact-links">
-            <a href="mailto:altemilyc@gmail.com" className="clink">
+            <a href={`mailto:${publicEmail}`} className="clink">
               <Mail size={15} />
-              altemilyc@gmail.com
+              {publicEmail}
             </a>
             <a
               href="https://www.linkedin.com/in/arianebcarvalho/"

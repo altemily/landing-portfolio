@@ -5,6 +5,8 @@ import tenhoHome from "../assets/tenho-home.png";
 import rodsHome from "../assets/rods-home.png";
 import type { Project, SkillGroup } from "../types/portfolio";
 
+export const publicEmail = "altemilyc@gmail.com";
+
 export const technologyItems = ["React", "React Native", "TypeScript", "Node.js", "NestJS", "PostgreSQL", "APIs REST", "Figma", "Design Systems", "UX/UI", "MVPs"];
 
 export const projects: Project[] = [
